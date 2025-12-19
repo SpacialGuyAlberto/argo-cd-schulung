@@ -1,0 +1,11 @@
+apiVersion: v1
+name: mitarbeiterverwaltung
+description: A Helm chart for deploying the lottery app + database
+type: application
+
+# Chart-Version (dient NUR dem Chart selbst, NICHT der App)
+version: 1.0.0
+
+# Die App-Version = Image-Version deiner App (z. B. Git-Tag)
+# Das überschreibst du in values.yaml oder per CI/CD
+appVersion: "0.0.1-SNAPSHOT"

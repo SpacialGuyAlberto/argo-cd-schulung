@@ -1,0 +1,6 @@
+backend:
+  serviceName: mitarbeiterverwaltung
+  servicePort: 80
+  port: 8081
+app:
+  name: mitarbeiterverwaltung
