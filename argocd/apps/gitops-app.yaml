@@ -9,7 +9,7 @@ spec:
   source:
     repoURL: https://github.com/SpacialGuyAlberto/argo-cd-schulung.git
     targetRevision: master
-    path: argoCD/apps/app1/manifests
+    path: argocd/apps/app1/manifests
 
   destination:
     server: https://kubernetes.default.svc
