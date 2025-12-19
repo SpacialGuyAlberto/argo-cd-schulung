@@ -1,0 +1,21 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: app1
+  namespace: argocd
+spec:
+  project: argo-project
+
+  source:
+    repoURL: https://github.com/SpacialGuyAlberto/argo-cd-schulung.git
+    targetRevision: main
+    path: argoCD/apps/app1/manifests
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: app1
+
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
